@@ -58,7 +58,7 @@ However, in some cases there's the need to specify differences in order to make 
 
 - <span style="color: #EEE">blackbox</span>, the default type, will execute normally and only carryover what's on the exit mapping
 - <span style="color: #c4c66a">passthrough</span> functions as a `blackbox`, but it will transparently carryover everything
-- <span style="color: #65CCA9">starter</span> and - <span style="color: #E44">terminator</span are used to mark the beginning of the flow, and the end
+- <span style="color: #65CCA9">starter</span> and - <span style="color: #E44">terminator</span> are used to mark the beginning of the flow, and the end
 - <span style="color: #ffcc5c">fork</span> functions as a `blackbox`, but it will display in a different color
 - <span style="color: #5a92d8">feeder</span> functions as a `blackbox`, but it will not be executed in the context of a previous unit. Feeders are executed whenever the unit they're flowing into executes.
 
