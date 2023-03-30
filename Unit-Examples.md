@@ -185,17 +185,17 @@ class NumericConditional < Caixanegra::Unit
     operator = input(:operator)
 
     result = case operator
-              when "="
-                base == target
-              when ">"
-                base > target
-              when "<"
-                base < target
-              when "<="
-                base <= target
-              when ">="
-                base >= target
-              end
+             when "="
+               base == target
+             when ">"
+               base > target
+             when "<"
+               base < target
+             when "<="
+               base <= target
+             when ">="
+               base >= target
+             end
 
     if result
       exit_through :true
@@ -206,4 +206,4 @@ class NumericConditional < Caixanegra::Unit
 end
 ```
 
-You're really only capped by your imagination 😃🚀
+You're only really capped by your imagination 😃🚀
