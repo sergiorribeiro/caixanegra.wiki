@@ -53,7 +53,7 @@ If the execution encounters a runtime error, `result` will be a string with the 
     "debug": {
         "history": [
             {
-                "timestamp": "unix timestamp of the execution moment,
+                "timestamp": "unix timestamp of the execution moment",
                 "message": "line that will appear on execution console"
             }
         ],
