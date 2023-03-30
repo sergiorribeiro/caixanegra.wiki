@@ -36,7 +36,7 @@ result = Caixanegra::Executor.new(
   flow_definition: get_flow_definition_hash,
   unit_scope: :sales_analysis,
   debug_mode: false,
-)
+).run
 ```
 
 ## Return
