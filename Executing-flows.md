@@ -1,7 +1,7 @@
 # Storage Solution
 **caixanegra** doesn't implement any flow storage solution.  
 Redis is used to perform transient transpositions between the application and the designer, but if no actions are taken to store it, the flow definition will vanish.  
-This way, there's no forced storage solution upon your application.
+This way, there's no forced storage solution upon your application (other than Redis).
 
 # Preparing Execution
 Everytime a flow needs to be executed, **caixanegra** needs the complete flow descriptor.  
