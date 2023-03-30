@@ -5,11 +5,11 @@ This way, there's no forced storage solution upon your application (other than R
 
 # Preparing Execution
 Everytime a flow needs to be executed, **caixanegra** needs the complete flow descriptor.  
-If execution is all you need, this JSON is all you need as preparation.  
-If your intent is to edit the flow, besides the JSON, we need a managed UID.  
+If execution is all you need, the descriptor is all you need as preparation.  
+If your intent is to edit the flow, besides the descriptor, we need a managed UID.  
 
 ```ruby
-uid = Caixanegra::Manager.handler(previously_stored_flow_json || {})
+uid = Caixanegra::Manager.handler(previously_stored_flow_descriptor || {})
 ```
 
 This UID is used to initialize the designer, and it's also the necessary ID to retrieve the changes made on the designer, like so:
