@@ -27,14 +27,12 @@ Flow execution is made through `Caixanegra::Executor` class.
 | ----------------- | ---------------- |
 | initial_carryover | What will be handed as the first unit's carryover. Face this as execution parameters |
 | flow_definition   | The complete flow definition, as a Hash. Transport is made through JSON serializations |
-| unit_scope        | Optional unit scope, used to hide and make available units that only make sense in certain scopes |
 | debug_mode        | Determine whether debugging trails are collected or not |
 
 ```ruby
 result = Caixanegra::Executor.new(
   initial_carryover: { some_id: 1 },
   flow_definition: get_flow_definition_hash,
-  unit_scope: :sales_analysis,
   debug_mode: false,
 ).run
 ```
