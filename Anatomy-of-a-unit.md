@@ -68,6 +68,7 @@ By inheriting `Caixanegra::Unit`, your class will receive some defs and accessor
 ## Configuration
 | Class defined Defs    | Argument type | What does it do? |
 | --------------------- | ------------- | ---------------- |
+| configure_scope       | [symbol]      | Defines the unit scope |
 | configure_name        | string        | Defines the unit name to display on the designer |
 | configure_description | string        | Defines the unit description to display on the designer |
 | configure_type        | symbol        | Specifies the unit type. See above |
