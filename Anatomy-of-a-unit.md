@@ -86,4 +86,5 @@ Inside this def, you can use a couple of predefined tools:
 | carry_over            | hash          | Merges any given hash into the current unit `carryover` |
 | persist               | hash          | Merges any given hash into the `storage` |
 | exit_through          | symbol        | Mark the specified exit as the exit to flow through |
+| exit_and_return       | -             | Prepare the result so it can be safely terminated. Should be used in a terminator unit |
 
