@@ -5,8 +5,8 @@ Every unit will be materialized into one flow step, which you can use multiple t
 **units** can accept (or not) input. If your unit, let's say, transform strings, it will need to receive at least one input, which will be the target string to work the transformation.  
 
 ## Data Types
-Current **caixanegra** version understands the formats `string`, `number`, `regex` and `dataset`.  
-- `string` and `number` are self-explanatory.
+Current **caixanegra** version understands the formats `string`, `number`, `boolean`, `regex` and `dataset`.  
+- `string`, `boolean` and `number` are self-explanatory.
 - `regex` will only apply different styles on the designer
 - `dataset` will limit the values to a user-defined list
 
