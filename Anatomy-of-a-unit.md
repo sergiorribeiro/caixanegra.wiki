@@ -26,7 +26,7 @@ So, if the `carryover` has a `name: John, surname: Doe` and the `full_name` inpu
 ## Configuration Keys
 | Key           | What does it do? |
 | ------------- | ---------------- |
-| type          | Input datatype. It can be `string`, `number`, `regex` or `dataset` |
+| type          | Input datatype. It can be `string`, `number`, `boolean`, `regex` or `dataset` |
 | editable      | Determines if the designer user can decide the input provenance and/or value |
 | default       | Sets the default value, when no value is found via regular mechanics |
 | display       | The input display text, that will show on the designer |
