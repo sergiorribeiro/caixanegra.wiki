@@ -7,7 +7,7 @@ Every unit will be materialized into one flow step, which you can use multiple t
 ## Data Types
 Current **caixanegra** version understands the formats `string`, `number`, `boolean`, `regex` and `dataset`.  
 - `string`, `boolean` and `number` are self-explanatory.
-- `regex` will only apply different styles on the designer
+- `regex` will enable the built-in regex editor and tester
 - `dataset` will limit the values to a user-defined list
 
 ## Value Provenance
